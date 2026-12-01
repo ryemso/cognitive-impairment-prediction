@@ -1,5 +1,20 @@
 # Cognitive Impairment Prediction
 
+> **AI / ML Research** · 2025.06–07 · 팀 50%
+
+## Project at a glance
+
+| 항목 | 내용 |
+|---|---|
+| 문제 / 접근 | 불균형 이진 분류, 모델 비교 및 임계값 최적화 |
+| 결과 | Recall 0.72 → 0.78 (팀 실험) |
+| 기술 | Python · Scikit-learn · Optuna · Stacking |
+| 참여 | 2025.06–07 · 팀 50% (본인 확인 기준) |
+
+[프로젝트 아카이브](https://ryemso.github.io/Portpolio/#archive) · [직무별 포트폴리오](https://ryemso.github.io/Portpolio/)
+
+---
+
 50세 이상 인구를 대상으로 **인지장애 경험 여부를 예측**한 이진 분류 프로젝트입니다.  
 False Negative의 비용을 고려해 Accuracy보다 **Recall을 우선 지표**로 두고 모델과 임계값을 비교했습니다.
 
@@ -73,4 +88,4 @@ python main.py
 ## Notes
 
 이 저장소는 프로젝트 전체 실험 중 재현 가능한 Stacking 예시를 정리한 것입니다.  
-프로젝트 전체 모델 비교와 결과 요약은 [AI/ML 포트폴리오](https://kimsportpolio.netlify.app/?ver=ai)에서 확인할 수 있습니다.
+프로젝트 전체 모델 비교와 결과 요약은 [AI/ML 포트폴리오](https://ryemso.github.io/Portpolio/?ver=ai)에서 확인할 수 있습니다.
